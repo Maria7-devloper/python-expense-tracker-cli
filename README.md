@@ -199,41 +199,7 @@ The following results are from automated checks of the program logic and interac
 - **Repository:** [python-cli-task-manager](https://github.com/Maria7-devloper/python-cli-task-manager)
 - **Email:** [mariashabbirdev@gmail.com](mailto:mariashabbirdev@gmail.com)
 
-## GitHub Upload Instructions
 
-If the repository has not yet been created:
-
-1. Sign in to GitHub and create a **public** repository named `python-cli-task-manager`.
-2. Do not initialize it with a README if you already have this project README locally.
-3. Open a terminal in this project folder and run:
-
-```bash
-git init
-git add task_manager.py task_summary_analyzer.py README.md
-git commit -m "Complete Project Studio CLI Task Manager"
-git branch -M main
-git remote add origin https://github.com/Maria7-devloper/python-cli-task-manager.git
-git push -u origin main
-```
-
-If the remote repository is already connected, use:
-
-```bash
-git add .
-git commit -m "Update Project Studio task manager"
-git push
-```
-
-If Git reports `Everything up-to-date`, there are no new committed changes to push. Check `git status`; if files are modified, run `git add .`, then `git commit`, then `git push`.
-
-## LMS Submission Checklist
-
-Submit these required items:
-
-- Public repository URL: https://github.com/Maria7-devloper/python-cli-task-manager
-- `task_manager.py`
-- `task_summary_analyzer.py`
-- `README.md`
 
 The repository URL above is the intended URL; this project has not been uploaded to GitHub by this package creation.
 \n\n<p align="center"><img src="assets/task-manager-footer.svg" alt="Project Studio closing graphic" width="100%"></p>\n
